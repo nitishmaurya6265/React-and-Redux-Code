@@ -11,7 +11,8 @@ export default function Item({ name, date, deleteclickhandler }) {
             {" "}
             <button
               className=" nbtn btn btn-danger"
-              onClick={() => deleteclickhandler(name)} >
+              onClick={() => deleteclickhandler(name)}
+            >
               <MdDelete />
             </button>
           </div>

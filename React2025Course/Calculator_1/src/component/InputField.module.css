@@ -1,0 +1,11 @@
+.inputField {
+  width: 100%;
+  padding: 10px;
+  font-size: 1.2rem;
+  border: 2px solid #dec7c7;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+text-align: right;
+    height: 40px;
+}

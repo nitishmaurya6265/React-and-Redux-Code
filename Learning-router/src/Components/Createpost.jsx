@@ -1,7 +1,6 @@
 import React, { useContext, useRef } from "react";
 import { Postlist } from "../store/Post-list";
 
-
 export default function Createpost() {
   const { addpost } = useContext(Postlist);
   const userid = useRef("");
@@ -9,10 +8,9 @@ export default function Createpost() {
   const reaction = useRef("");
   const content = useRef("");
   const tag = useRef("");
-  
 
   const addnewpost = (event) => {
-    event.preventDefault();;
+    event.preventDefault();
     const useid = userid.current.value;
     const titlename = title.current.value;
     const noreaction = reaction.current.value;
@@ -24,7 +22,6 @@ export default function Createpost() {
     reaction.current.value = "";
     content.current.value = "";
     tag.current.value = "";
-  
   };
 
   return (

@@ -1,0 +1,38 @@
+/* h1 {
+    color: #c73131;
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+} */
+
+input {
+    width: 100%;
+    height: 50px;
+    font-size: 1.5rem;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.my-row {
+    margin: 40px;
+   
+    width: 100%;
+    align-items:left;
+}
+
+.my-button {
+    width: 80px;
+    height: 100%;
+    font-size: 1.5rem;
+}
+.item-container {
+    margin-top: 20px;
+    width: 100%;
+    text-align: left;
+}
+
+.todo-container {
+    margin-top: 20px;
+    width: 100%;
+    text-align: left;
+}

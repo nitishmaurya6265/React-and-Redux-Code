@@ -5,9 +5,7 @@ export default function Display() {
   return (
     <>
       <div className="col-lg-5 mx-auto">
-       
-         <h3 className="mb-4"> The Current Value is: {counterval}</h3>
-     
+        <h3 className="mb-4"> The Current Value is: {counterval}</h3>
       </div>
     </>
   );

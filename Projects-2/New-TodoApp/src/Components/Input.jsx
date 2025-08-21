@@ -25,7 +25,9 @@ export default function Input() {
             <input type="date" placeholder="Enter date" ref={itemdate} />
           </div>
           <div className="col-2">
-            <button className="btn btn-success" onClick={additemclick}>Add</button>
+            <button className="btn btn-success" onClick={additemclick}>
+              Add
+            </button>
           </div>
         </div>
       </div>

@@ -1,0 +1,24 @@
+
+
+li{
+  font-size: 20px;
+  color: #191515;
+  font-weight: bold;
+  margin: 10px 0 50px 0;
+  padding: 10px;
+  list-style-type: none;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  transition: background-color 0.3s ease;
+}
+
+.btn {
+  background-color: #b7b1b1;
+  color: rgb(214, 29, 29);
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+    
+    float: right;
+}

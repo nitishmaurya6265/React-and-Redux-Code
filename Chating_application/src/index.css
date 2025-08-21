@@ -1,0 +1,44 @@
+.messcontainer{
+   height: 80%;
+   width: 80%;
+   border: 2px solid orange;
+   margin: auto;
+   display: flex;
+   flex-direction: column;
+
+   align-items: flex-end;
+   justify-content: flex-end;
+
+
+
+}
+.containers{
+    height: 450px;
+    width: 100%;
+    border: 2px solid red;
+
+}
+
+.message{
+    border: 2px solid pink;
+    max-width: 90%;
+    word-wrap: break-word;
+    
+    margin:10px 5px ;
+    
+    
+    
+}
+.input{
+    float: right;
+    width: 70%;
+    margin: 5px 50px;
+}
+.input input{
+    width: 100%;
+   
+    height: 40px;
+    border: 4px solid papayawhip;
+    border-radius: 10px;
+
+}

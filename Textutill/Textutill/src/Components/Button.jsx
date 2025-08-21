@@ -1,10 +1,9 @@
-import React from 'react';
+import React from "react";
 
-export default function Button({buttons,clickHandler}) {
-
+export default function Button({ buttons, clickHandler }) {
   return (
-    <div className='btn'>
-      <button onClick={()=>clickHandler(buttons)}>{buttons}</button>
+    <div className="btn">
+      <button onClick={() => clickHandler(buttons)}>{buttons}</button>
     </div>
   );
 }

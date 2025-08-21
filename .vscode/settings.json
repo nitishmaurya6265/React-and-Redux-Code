@@ -1,0 +1,6 @@
+{
+  "git.decorations.enabled": false,
+  "git.countBadge": "all",
+  "git.enabled": false,
+  "git.enableStatusBarSync": false
+}
