@@ -1,0 +1,41 @@
+.app-container{
+    display: flex;
+    
+}
+
+.content{
+    width: 100%;
+    
+}
+
+.sidebar{
+    min-height: 500px;
+}
+
+.postfield{
+
+    max-width: 500px;
+    margin: 50px;
+    border: 3px solid red;
+
+    
+}
+
+.postfield form{
+    display: flex;
+    
+align-items: center;
+flex-direction: column;
+}
+.postfield form input{
+    width: 100%;
+
+}
+
+.tag{
+    margin: 3px;
+}
+
+.postcont{   
+    margin: 14px;
+}

@@ -1,0 +1,7 @@
+.container{
+    border: 2px solid red;
+    width: 50%;
+    margin: auto;
+    min-height: 400px;
+    background-color: rgba(4, 8, 8, 0.237);
+}

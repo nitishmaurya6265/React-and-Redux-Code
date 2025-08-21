@@ -1,0 +1,21 @@
+
+h1{
+    font-size: large;
+}
+
+input{
+    
+    width: 100%;
+}
+.Nrow{
+    margin: 7px 4px;
+}
+
+.item_container{
+    text-align: left;
+}
+
+.nbtn{
+    min-width: 70px;
+}
+

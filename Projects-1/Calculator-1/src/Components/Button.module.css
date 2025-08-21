@@ -1,0 +1,15 @@
+.btns{
+    height: 70px;
+    width: 70px;
+    margin: 9px;
+    padding: 5px;
+    background-color: antiquewhite;
+    border-radius: 10px;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0px 19px;
+}

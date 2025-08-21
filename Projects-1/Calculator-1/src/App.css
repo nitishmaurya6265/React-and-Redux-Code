@@ -1,0 +1,12 @@
+.Container{
+  border: 4px solid rgb(188, 171, 171);
+  margin: auto;
+  width: 360px;
+  border-radius: 10px;
+  box-shadow: inset;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  background-color: rgba(11, 11, 11, 0.479);
+}
